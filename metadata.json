@@ -1,0 +1,9 @@
+{
+  "name": " GI ENERGY MAINTENANCE PV",
+  "description": "Une application mobile-first de gestion de maintenance photovoltaïque GI ENERGY avec analyse IA, gestion multi-sites et rapports PDF.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

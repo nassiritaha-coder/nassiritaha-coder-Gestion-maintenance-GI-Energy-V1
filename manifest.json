@@ -1,0 +1,27 @@
+
+{
+  "name": "GI ENERGY MAINTENANCE",
+  "short_name": "GI MAINT",
+  "description": "Système professionnel de gestion de maintenance solaire GI ENERGY.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050810",
+  "theme_color": "#e35617",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/192/solar-panel.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://img.icons8.com/fluency/512/solar-panel.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["productivity", "business"],
+  "prefer_related_applications": false
+}
